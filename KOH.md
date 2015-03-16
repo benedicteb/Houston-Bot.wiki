@@ -1,5 +1,3 @@
-# KOH
-
 Houston-boten har en database som brukes for registrering av antall besøkende på
 KOH samt noen verktøy relatert til denne.
 
