@@ -19,11 +19,20 @@ Der du erstatter ``antallbesøkende'' en integer som er hvor mange som har vært
 innom. Hvis ting ble registrert riktig vil du få tilbake meldingen:
 
 ```
-OK, registered antallbesøkende for today, dato.
+OK, registered antallbesøkende for dato.
 ```
 
 Hvis du ikke får noen beskjed tilbake, fjern boten fra vennelista di og legg den
 til på nytt.
+
+Det er også mulig å registrere for andre datoer enn i dag. Da legger du til
+`--date` argumentet:
+
+```
+kohbesok register antall --date YYYY-mm-dd
+```
+
+Du skal da få ut en lignende OK-beskjed som over hvis alt gikk bra.
 
 ## Få data tilsendt som csv
 
