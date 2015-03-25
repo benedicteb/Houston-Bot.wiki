@@ -1,5 +1,3 @@
-# Brukeradministrasjon
-
 For å registere KOH-data og bestille kopier per epost typisk ting veldig
 relatert til Houston, så må du være registrert som en bruker av boten.
 
